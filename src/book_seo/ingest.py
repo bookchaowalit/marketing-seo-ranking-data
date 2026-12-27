@@ -57,7 +57,7 @@ httpx = _HttpxProxy()
 try:
     from bs4 import BeautifulSoup
 except ImportError:  # pragma: no cover
-    BeautifulSoup = None  # type: ignore
+    BeautifulSoup = None  # type: ignore[assignment, misc]
 
 try:
     from . import config as _dp_config

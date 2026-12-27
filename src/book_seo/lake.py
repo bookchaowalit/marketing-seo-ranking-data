@@ -64,8 +64,8 @@ class LakeIngestError(RuntimeError):
 def _sync_exc():
     pa = _pa_mod()
     global LakeUnavailable, LakeIngestError
-    LakeUnavailable = pa.LakeUnavailable  # type: ignore
-    LakeIngestError = pa.LakeIngestError  # type: ignore
+    LakeUnavailable = pa.LakeUnavailable  # type: ignore[misc]
+    LakeIngestError = pa.LakeIngestError  # type: ignore[misc]
 
 
 def _contract():
